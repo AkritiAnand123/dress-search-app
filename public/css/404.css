@@ -1,0 +1,13 @@
+
+
+body {
+    font-family: system-ui, sans-serif;
+    background: #fff1f2;
+    text-align: center;
+    padding: 5rem;
+}
+
+h1 {
+    color: #be123c;
+    font-size: 2rem;
+}

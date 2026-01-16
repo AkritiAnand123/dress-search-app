@@ -1,0 +1,26 @@
+
+
+body {
+    font-family: system-ui, sans-serif;
+    background: #ecfdf5;
+    text-align: center;
+    padding: 4rem;
+}
+
+header h1 {
+    color: #065f46;
+}
+
+a {
+    display: inline-block;
+    margin-top: 2rem;
+    padding: 0.75rem 1.5rem;
+    background: #10b981;
+    color: white;
+    text-decoration: none;
+    border-radius: 0.5rem;
+}
+
+a:hover {
+    background: #059669;
+}
